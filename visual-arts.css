@@ -96,3 +96,5 @@ body{background-color:#f0ece4;background-image:radial-gradient(ellipse at 3% 40%
 #collaborations .artist-heading{margin-bottom:30px}
 #collaborations .artist-gallery{scrollbar-color:#aa96ba transparent}
 @media(max-width:700px){#collaborations{padding:34px 5% 28px}#collaborations .artist-heading{margin-bottom:22px}}
+
+#collaborations{scroll-margin-top:90px}#collaborations .artist-gallery{scroll-snap-type:x mandatory;scroll-padding-inline:2px}#collaborations .artist-tile{scroll-snap-align:start}#collaborations .artist-tile:focus-visible{outline:2px solid #745a86;outline-offset:4px;border-radius:8px}@media(max-width:360px){#collaborations .artist-heading{font-size:22px;letter-spacing:-.7px}}
