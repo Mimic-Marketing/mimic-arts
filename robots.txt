@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mimic-marketing.github.io/mimic-arts/sitemap.xml
