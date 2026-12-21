@@ -76,3 +76,7 @@ body{background-color:#f0ece4;background-image:radial-gradient(ellipse at 3% 40%
 
 /* Independent FAQ columns prevent empty row gaps when a card opens. */
 .faq-grid>div:last-child{display:block;columns:2;column-gap:16px}.faq-grid details{display:inline-block;vertical-align:top;width:100%;break-inside:avoid;margin:0 0 14px}.faq-grid summary{min-height:82px}.faq-grid details p{padding-right:35px}.faq-grid h2{max-width:650px}.faq-grid>div:first-child{align-items:center}@media(max-width:700px){.faq-grid>div:last-child{columns:1}.faq-grid details{margin-bottom:11px}.faq-grid summary{min-height:76px}.faq-grid>div:first-child{align-items:flex-start}.faq-grid h2{max-width:210px}.faq-grid>div:first-child .btn{flex-shrink:0}.faq-grid details p{padding-right:24px}}
+
+/* Bring the desktop artwork closer to the copy without crossing the title. */
+@media(min-width:701px){.hero-art-new{left:40%;right:3%}.hero-copy-new{width:40%;padding-right:20px}.hero.hero-slider h1{font-size:clamp(28px,2.95vw,50px)}}
+@media(min-width:701px) and (max-width:1050px){.hero-art-new{left:43%;right:1%}.hero-copy-new{width:43%}.hero.hero-slider h1{font-size:2.95vw}}
